@@ -53,8 +53,20 @@ hidden = model(model.embed_tokens(next_ids), cache)[:, -1]   # 之後一次一�
 
 ## 實測
 
-Mac Studio（M5 Max，128 GB），`OpenFormosa/barbet-1b-structured-sft`，1024 個 token 的 prompt、greedy 生成 128 個 token，
-`scripts/bench_mlx.py`，所有後端都先用完整 prompt 暖機。測試時這台機器同時有其他服務在跑，解碼速度兩次量測的範圍都列出來：
+`OpenFormosa/barbet-1b-structured-sft`，1024 個 token 的 prompt、greedy 生成 128 個 token，`scripts/bench_mlx.py`，所有後端都先用完整 prompt 暖機。
+
+**Mac mini（M4，16 GB），測試時沒有其他工作：**
+
+| 後端 | prefill（tok/s） | 解碼（tok/s） | 前 128 個 token 與 PyTorch fp32 相同 | 峰值記憶體 |
+|---|---:|---:|---:|---:|
+| PyTorch CPU fp32 | 359 | 13.1 | 參考 | — |
+| PyTorch MPS fp32 | 545 | 16.4 | 128／128 | — |
+| MLX fp32 | 1,094 | 19.3 | 128／128 | 6.3 GB |
+| MLX bfloat16 | 1,336 | 36.2 | 128／128 | 2.7 GB |
+| MLX bfloat16＋int8 | 1,262 | 52.6 | 128／128 | 3.1 GB |
+| MLX bfloat16＋int4 | 1,262 | 71.2 | 128／128 | 2.6 GB |
+
+**Mac Studio（M5 Max，128 GB），測試時這台機器同時有其他服務在跑，解碼速度列兩次量測的範圍：**
 
 | 後端 | prefill（tok/s） | 解碼（tok/s） | 前 128 個 token 與 PyTorch fp32 相同 | 峰值記憶體 |
 |---|---:|---:|---:|---:|
