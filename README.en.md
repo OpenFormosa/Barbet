@@ -144,6 +144,7 @@ The released checkpoint gives these results at exactly 1,048,576 tokens (details
 - [Transformers usage](docs/transformers_usage.md)
 - [Checkpoint conversion](docs/checkpoint_conversion.md)
 - [Long context](docs/long_context.md)
+- [Inference on Apple Silicon (MLX)](docs/mlx.md) (Traditional Chinese)
 - [Development](docs/development.md)
 - [Model card](model_cards/barbet-1b-base/README.md)
 - [Native 1M training and evaluation report](https://openformosa.com/blog/2026/08/30/barbet-1b-native-1m/)

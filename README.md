@@ -144,6 +144,7 @@ Barbet 是 decoder-only 的因果語言模型，有以下特點：
 - [Transformers 使用方式](docs/transformers_usage.md)
 - [檢查點轉換](docs/checkpoint_conversion.md)
 - [長前後文](docs/long_context.md)
+- [在 Apple Silicon 上推論（MLX）](docs/mlx.md)
 - [開發](docs/development.md)
 - [模型卡](model_cards/barbet-1b-base/README.md)
 - [Barbet 1B Base 的原生 1M：完整訓練與評測報告](https://openformosa.com/blog/2026/08/30/barbet-1b-native-1m/)
