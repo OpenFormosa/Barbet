@@ -163,10 +163,10 @@ OpenFormosa is a community project. Everyone can be a contributor.
 
 - Questions and discussion: [Discord](https://discord.gg/N4YnrjjcW7) or the [community page](https://openformosa.com/community/)
 - Bugs and ideas: [Issues](https://github.com/OpenFormosa/Barbet/issues)
-- Pull requests: read [CONTRIBUTING.md](https://github.com/OpenFormosa/openformosa.com/blob/main/CONTRIBUTING.md) first
+- Pull requests: read the [contributing guide](https://openformosa.com/contributing/) first
 - General contact: <hello@openformosa.com>
 - Security: <security@openformosa.com> (please do not open a public issue)
-- Code of conduct: [CODE_OF_CONDUCT.md](https://github.com/OpenFormosa/openformosa.com/blob/main/CODE_OF_CONDUCT.md); report to <conduct@openformosa.com>
+- Code of conduct: [openformosa.com/code-of-conduct](https://openformosa.com/code-of-conduct/); report to <conduct@openformosa.com>
 
 ## License
 
