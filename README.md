@@ -163,10 +163,10 @@ OpenFormosa 是社群專案，每個人都可以是貢獻者。
 
 - 討論與提問：[Discord](https://discord.gg/N4YnrjjcW7) 或 [社群頁](https://openformosa.com/community/)
 - 回報問題或提議功能：[Issues](https://github.com/OpenFormosa/Barbet/issues)
-- 送出修改：請先讀 [CONTRIBUTING.md](https://github.com/OpenFormosa/openformosa.com/blob/main/CONTRIBUTING.md)
+- 送出修改：請先讀[貢獻指南](https://openformosa.com/contributing/)
 - 一般聯絡：<hello@openformosa.com>
 - 安全問題：<security@openformosa.com>（請不要公開發 issue）
-- 行為準則：[CODE_OF_CONDUCT.md](https://github.com/OpenFormosa/openformosa.com/blob/main/CODE_OF_CONDUCT.md)，回報請寄 <conduct@openformosa.com>
+- 行為準則：[openformosa.com/code-of-conduct](https://openformosa.com/code-of-conduct/)，回報請寄 <conduct@openformosa.com>
 
 ## 授權
 
