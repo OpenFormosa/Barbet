@@ -17,6 +17,9 @@ dependencies = [
 dev = [
   "pytest>=8",
 ]
+mlx = [
+  "mlx>=0.25",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
