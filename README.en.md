@@ -176,7 +176,7 @@ Model weights are also released under the Apache License 2.0. Please follow the 
 
 ## Acknowledgements
 
-Compute and research support come from Taipei-1, NTU Speech Lab, and NTU SPML Lab. Thanks to everyone who opened an issue, sent a pull request, or joined the discussion.
+Compute comes from Taipei-1, used jointly with our partner ASUS. Research labs such as NTU Speech Lab and NTU SPML Lab, the public sector, and industry also support the work. Thanks to everyone who opened an issue, sent a pull request, or joined the discussion.
 
 The full list of people and institutions we thank is on the [OpenFormosa website](https://openformosa.com/community/#thanks).
 
